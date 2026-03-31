@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday, My Love 💖</title>
+    <meta
+      name="description"
+      content="A private romantic birthday surprise website"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="music-player glass-card">
+      <button id="musicToggle" aria-label="Toggle music">▶ Music</button>
+      <span>Romantic soundtrack</span>
+    </div>
+
+    <audio id="bgMusic" loop>
+      <source src="assets/music/romantic-track.mp3" type="audio/mpeg" />
+    </audio>
+
+    <div class="journey-shell">
+      <header class="top-bar glass-card">
+        <div>
+          <p class="eyebrow">Private birthday journey</p>
+          <strong>For my favorite person 💖</strong>
+        </div>
+        <div class="progress-panel">
+          <div id="stepDots" class="step-dots" aria-label="Journey progress"></div>
+          <p id="stepLabel" class="step-label">Step 1 of 7 · Welcome</p>
+        </div>
+      </header>
+
+      <main id="mainContent" class="journey">
+        <section class="step-screen active hero-step" data-step="0">
+          <div class="background-glow"></div>
+          <div class="floating-items" id="floatingItems"></div>
+
+          <div class="hero-content glass-card">
+            <p class="eyebrow">A little surprise for you 🎀</p>
+            <h1 id="greetingText">Happy Birthday, My Love</h1>
+            <p class="subtitle">
+              This is now a step-by-step birthday experience, so every part of the
+              surprise opens one by one.
+            </p>
+
+            <div class="hero-badges" aria-label="Special features">
+              <span>✨ dreamy animations</span>
+              <span>📸 memory gallery</span>
+              <span>💌 extra surprises</span>
+            </div>
+
+            <div class="sticker-row" aria-label="Cute Bubu and Dudu stickers">
+              <button class="sticker-card sticker-burst" type="button" data-message="You + me + cute chaos forever. 💞">
+                <img src="https://cdn2.cdnstep.com/l3XP16i4jNpGBntzrSqF/0-3.thumb128.png" alt="Cute Bubu and Dudu sticker" loading="lazy" />
+              </button>
+              <button class="sticker-card sticker-burst" type="button" data-message="A tiny sticker hug just for your birthday. 🎀">
+                <img src="https://cdn2.cdnstep.com/l3XP16i4jNpGBntzrSqF/1-3.thumb128.png" alt="Cute Bubu and Dudu sticker" loading="lazy" />
+              </button>
+              <button class="sticker-card sticker-burst" type="button" data-message="You make my heart this happy every day. ✨">
+                <img src="https://cdn2.cdnstep.com/l3XP16i4jNpGBntzrSqF/2-4.thumb128.png" alt="Cute Bubu and Dudu sticker" loading="lazy" />
+              </button>
+              <button class="sticker-card sticker-burst" type="button" data-message="Extra cuddly birthday love unlocked. 🥰">
+                <img src="https://cdn2.cdnstep.com/l3XP16i4jNpGBntzrSqF/6-3.thumb128.png" alt="Cute Bubu and Dudu sticker" loading="lazy" />
+              </button>
+            </div>
+
+            <div class="cta-row">
+              <button id="startJourneyBtn">Start the surprise 💌</button>
+              <button id="surpriseBtn" class="secondary">Mini surprise 💖</button>
+            </div>
+
+            <p class="small-note">Tap through the steps for cake, wishes, memories, cute coupons, and hidden love notes.</p>
+          </div>
+
+          <div class="cake-scene">
+            <div class="balloons" aria-hidden="true">
+              <span class="balloon b1"></span>
+              <span class="balloon b2"></span>
+              <span class="balloon b3"></span>
+              <span class="balloon b4"></span>
+            </div>
+
+            <div class="cake" id="cake">
+              <div class="candles">
+                <span class="candle"><span class="flame"></span></span>
+                <span class="candle"><span class="flame"></span></span>
+                <span class="candle"><span class="flame"></span></span>
+              </div>
+              <div class="cake-top"></div>
+              <div class="cake-middle"></div>
+              <div class="cake-bottom"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="step-screen celebration-step" data-step="1">
+          <div class="section-heading">
+            <p class="eyebrow">Step 2</p>
+            <h2>Make a wish</h2>
+          </div>
+
+          <div class="two-column">
+            <div class="glass-card ritual-card">
+              <h3>Birthday ritual 🎂</h3>
+              <p>
+                Light the candles, turn on the music, and let the fireworks celebrate you.
+              </p>
+              <div class="cta-row">
+                <button id="lightCandlesBtn">Light the candles 🎂</button>
+                <button id="wishBtn" class="secondary">Send a sweet wish ✨</button>
+              </div>
+              <div id="wishText" class="wish-text glass-card">
+                A little birthday wish will appear here.
+              </div>
+            </div>
+
+            <div class="glass-card ritual-card visual-card">
+              <p class="eyebrow">Glow moment</p>
+              <h3>All the warm birthday vibes</h3>
+              <p>
+                Once the candles glow, the rest of the surprise feels even more magical.
+              </p>
+            </div>
+          </div>
+
+          <div id="fireworks" class="fireworks" aria-hidden="true"></div>
+        </section>
+
+        <section class="step-screen message-step" data-step="2">
+          <div class="section-heading">
+            <p class="eyebrow">Step 3</p>
+            <h2>A letter from my heart</h2>
+          </div>
+
+          <div class="glass-card message-card" id="messageCard">
+            <p id="typedMessage" class="typed-message"></p>
+            <p class="small-note">Tap this note and watch little hearts float up ✨</p>
+          </div>
+
+          <div class="reasons-grid">
+            <button class="glass-card reason-card secret-heart" data-secret="I love the way your smile makes everything feel lighter. 🌸">
+              <strong>Your smile</strong>
+              <span>Tap to reveal</span>
+            </button>
+            <button class="glass-card reason-card secret-heart" data-secret="I love how safe, warm, and happy I feel with you. ☁️">
+              <strong>Your heart</strong>
+              <span>Tap to reveal</span>
+            </button>
+            <button class="glass-card reason-card secret-heart" data-secret="I love every little memory we keep making together. 🎀">
+              <strong>Our memories</strong>
+              <span>Tap to reveal</span>
+            </button>
+          </div>
+        </section>
+
+        <section class="step-screen memories-step" data-step="3">
+          <div class="section-heading">
+            <p class="eyebrow">Step 4</p>
+            <h2>Photos, memories & little promises</h2>
+          </div>
+
+          <div class="glass-card slideshow-card">
+            <div class="slideshow-frame">
+              <div id="slideshow" class="slideshow fancy-frame"></div>
+            </div>
+
+            <div class="photo-options">
+              <button id="shuffleSlides" class="secondary" type="button">Shuffle ✨</button>
+              <button id="toggleFrame" class="secondary active-option" type="button">Glow frame 🌟</button>
+              <button id="toggleAutoplay" class="secondary" type="button">Pause auto 💞</button>
+            </div>
+
+            <div id="memoryThumbs" class="memory-thumbs" aria-label="Memory thumbnails"></div>
+
+            <div class="slideshow-controls">
+              <button id="prevSlide">←</button>
+              <span id="slideCaption">Our sweetest memories together</span>
+              <button id="nextSlide">→</button>
+            </div>
+          </div>
+
+          <div class="promise-grid">
+            <div class="glass-card promise-card">🌷 More dates, more laughs, more us.</div>
+            <div class="glass-card promise-card">📸 More beautiful memories to collect together.</div>
+            <div class="glass-card promise-card">💞 More love in every ordinary day.</div>
+          </div>
+        </section>
+
+        <section class="step-screen adore-step" data-step="4">
+          <div class="section-heading">
+            <p class="eyebrow">Step 5</p>
+            <h2>Little reasons I adore you</h2>
+          </div>
+
+          <div class="two-column">
+            <div class="glass-card ritual-card">
+              <h3>Everything about you feels special 🌸</h3>
+              <p>
+                These are tiny reminders of why loving you feels so easy, warm, and beautiful.
+              </p>
+              <div class="reasons-grid">
+                <button class="glass-card reason-card secret-heart" data-secret="Your laugh can turn an ordinary moment into my favorite memory. 💗">
+                  <strong>Your laugh</strong>
+                  <span>Pure sunshine energy</span>
+                </button>
+                <button class="glass-card reason-card secret-heart" data-secret="The way you care so deeply makes everything feel safe and soft. ☁️">
+                  <strong>Your kindness</strong>
+                  <span>The softest comfort</span>
+                </button>
+                <button class="glass-card reason-card secret-heart" data-secret="With you, even the smallest moments feel extra special and unforgettable. ✨">
+                  <strong>Your presence</strong>
+                  <span>My favorite feeling</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="glass-card ritual-card visual-card">
+              <p class="eyebrow">Soft reminder</p>
+              <h3>You are the magic</h3>
+              <p>
+                Your smile, your heart, and your energy make life brighter in the sweetest way.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="step-screen coupon-step" data-step="5">
+          <div class="section-heading">
+            <p class="eyebrow">Step 6</p>
+            <h2>Open your birthday coupons</h2>
+          </div>
+
+          <div class="extras-grid">
+            <button class="glass-card secret-heart" data-secret="Coupon unlocked: one cozy movie night with unlimited cuddles and snacks. 🎬💞">
+              🎟️ Movie Night
+            </button>
+            <button class="glass-card secret-heart" data-secret="Coupon unlocked: one sweet date planned just for you, from start to finish. 🌷">
+              🍰 Cute Date
+            </button>
+            <button class="glass-card secret-heart" data-secret="Coupon unlocked: one extra-long hug session whenever you need it most. 🤗">
+              💌 Hug Pass
+            </button>
+            <button class="glass-card secret-heart" data-secret="Coupon unlocked: your favorite treat, delivered with lots of love. 🍫">
+              🍓 Sweet Treat
+            </button>
+          </div>
+
+          <div class="final-note glass-card">
+            Choose any coupon you like — they are all made especially for you. 💖
+          </div>
+        </section>
+
+        <section class="step-screen surprise-step" data-step="6">
+          <div class="section-heading">
+            <p class="eyebrow">Step 7</p>
+            <h2>Final surprises for you</h2>
+          </div>
+
+          <div class="sticker-gallery">
+            <button class="sticker-card sticker-burst" type="button" data-message="If I could gift you a thousand hugs, I would. 💗">
+              <img src="https://cdn2.cdnstep.com/l3XP16i4jNpGBntzrSqF/24-1.thumb128.png" alt="Bubu and Dudu sticker" loading="lazy" />
+            </button>
+            <button class="sticker-card sticker-burst" type="button" data-message="Birthday kisses and cozy cuddles for you. 💋">
+              <img src="https://cdn2.cdnstep.com/l3XP16i4jNpGBntzrSqF/37-1.thumb128.png" alt="Bubu and Dudu sticker" loading="lazy" />
+            </button>
+            <button class="sticker-card sticker-burst" type="button" data-message="You are my favorite notification and favorite person. 📱💖">
+              <img src="https://cdn2.cdnstep.com/l3XP16i4jNpGBntzrSqF/26-1.thumb128.png" alt="Bubu and Dudu sticker" loading="lazy" />
+            </button>
+            <button class="sticker-card sticker-burst" type="button" data-message="This page was made with love, glitter, and you in mind. 🌸">
+              <img src="https://cdn2.cdnstep.com/l3XP16i4jNpGBntzrSqF/29-1.thumb128.png" alt="Bubu and Dudu sticker" loading="lazy" />
+            </button>
+            <button class="sticker-card sticker-burst" type="button" data-message="Forever your soft place to land. ☁️">
+              <img src="https://cdn2.cdnstep.com/l3XP16i4jNpGBntzrSqF/27-1.thumb128.png" alt="Bubu and Dudu sticker" loading="lazy" />
+            </button>
+            <button class="sticker-card sticker-burst" type="button" data-message="You deserve every cute thing in the universe today. 🌙">
+              <img src="https://cdn2.cdnstep.com/l3XP16i4jNpGBntzrSqF/28-1.thumb128.png" alt="Bubu and Dudu sticker" loading="lazy" />
+            </button>
+          </div>
+
+          <div class="extras-grid">
+            <button class="glass-card secret-heart" data-secret="You are my favorite place, person, and feeling. 💞">
+              💖 Secret Heart 1
+            </button>
+            <button class="glass-card secret-heart" data-secret="Every day with you feels like a celebration. 🎉">
+              🎀 Secret Heart 2
+            </button>
+            <button class="glass-card secret-heart" data-secret="No matter where life takes us, I choose you. Always. 🌙">
+              ✨ Secret Heart 3
+            </button>
+          </div>
+
+          <div id="secretReveal" class="glass-card secret-reveal">
+            Click a heart or sticker to reveal a hidden message.
+          </div>
+
+          <div class="final-note glass-card" id="finalNote">
+            If I could wrap all my love into one gift, it still would not be enough for you. 💘
+          </div>
+
+          <div class="video-box glass-card">
+            <h3>Personal video message</h3>
+            <p>Add your own clip in <code>assets/video/message.mp4</code>.</p>
+            <video controls preload="none" poster="" class="video-player">
+              <source src="assets/video/message.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </section>
+      </main>
+
+      <footer class="journey-nav glass-card">
+        <button id="prevStep" class="secondary">← Previous</button>
+        <span id="navHint">Tap “Start the surprise” to begin.</span>
+        <button id="nextStep">Next →</button>
+      </footer>
+    </div>
+
+    <div id="confettiLayer"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
